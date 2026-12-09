@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ChartDrop" android:textColor="@color/accent" android:textSize="22sp"
+            android:textStyle="bold" android:paddingEnd="16dp" />
+
+        <EditText android:id="@+id/search" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Search songs, artists, charters…"
+            android:inputType="text" android:imeOptions="actionSearch" android:singleLine="true"
+            android:textColor="@color/text" android:textColorHint="@color/dim" />
+
+        <Spinner android:id="@+id/instrument" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:background="@drawable/focus_bg"
+            android:padding="8dp" android:layout_marginStart="8dp" />
+
+        <Spinner android:id="@+id/difficulty" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:background="@drawable/focus_bg"
+            android:padding="8dp" />
+
+        <Button android:id="@+id/go" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Search" />
+
+        <Button android:id="@+id/library" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Library" />
+
+        <Button android:id="@+id/launch" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Play" />
+    </LinearLayout>
+
+    <Button android:id="@+id/grant" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:text="ChartDrop needs “All files access” to write to Documents/Clone Hero/Songs — tap to grant" />
+
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="6dp" android:paddingBottom="6dp" android:textColor="@color/dim"
+        android:textSize="13sp" />
+
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:divider="@null" android:dividerHeight="2dp"
+        android:listSelector="@drawable/focus_bg" android:drawSelectorOnTop="false"
+        android:background="@color/panel" android:padding="4dp" />
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="6dp" android:textColor="@color/dim" android:textSize="12sp"
+        android:text="A: download · Y: search · X: library/results · After downloading, run Settings → Scan Songs in Clone Hero." />
+</LinearLayout>
